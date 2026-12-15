@@ -1,0 +1,24 @@
+name: Keep demo alive
+
+# Atlas pauses free clusters that get no connections. A login with an account
+# that does not exist makes the live API query the database and changes nothing.
+on:
+  schedule:
+    - cron: "17 6 */3 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Query the database through the live API
+        run: |
+          body=$(curl -sS --max-time 90 --retry 5 --retry-delay 20 \
+            -H "Content-Type: application/json" \
+            -d '{"email":"keep-alive@example.com","password":"Not-A-Real-Account-1"}' \
+            https://karino.vercel.app/api/auth/login)
+          echo "$body"
+          echo "$body" | grep -q "Invalid email or password"
