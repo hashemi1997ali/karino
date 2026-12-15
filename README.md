@@ -1,13 +1,14 @@
 # ✅ Karino
 
+[![CI](https://github.com/hashemi1997ali/karino/actions/workflows/ci.yml/badge.svg)](https://github.com/hashemi1997ali/karino/actions/workflows/ci.yml)
+
 A responsive full-stack productivity platform built with **Next.js, Express, TypeScript, MongoDB, and configurable AI providers**.
 
 Karino combines personal task planning, a private AI assistant, secure account management, role-based administration, contact workflows, and persistent support chat in one bilingual web application.
 
-## 🚀 Live Demo
+## 🌐 Live Demo
 
-🔗 **Website:**  
-Click [here](https://karino.vercel.app) to view the live demo.
+🔗 **Website:** [karino.vercel.app](https://karino.vercel.app)
 
 ## 📖 Project Overview
 
@@ -88,24 +89,15 @@ karino/
 
 ## 🛠️ Technology Stack
 
-### Client
-
-- Next.js 16 and React 19
-- TypeScript
-- Tailwind CSS
-- TanStack Query
-- React Hook Form and Zod
-- Radix UI and Lucide icons
-
-### Server
-
-- Node.js 24 and Express 5
-- TypeScript
-- MongoDB and Mongoose
-- JWT and bcrypt
-- Zod
-- Multer and Cloudinary
-- Brevo transactional email
+| Layer          | Technologies                                                                             |
+| -------------- | ---------------------------------------------------------------------------------------- |
+| Client         | Next.js 16, React 19, TypeScript, Tailwind CSS, TanStack Query, Radix UI, Lucide icons   |
+| Forms          | React Hook Form, Zod                                                                     |
+| API            | Node.js 24, Express 5, TypeScript, Zod                                                   |
+| Authentication | JWT, bcrypt                                                                              |
+| Data           | MongoDB, Mongoose                                                                        |
+| AI             | Any OpenAI-compatible provider (Groq, OpenRouter, OpenAI, Gemini, Ollama)                |
+| Services       | Cloudinary and Multer for image uploads, Brevo for transactional email                   |
 
 ## 🚀 Getting Started
 
